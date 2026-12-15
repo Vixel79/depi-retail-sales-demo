@@ -1,0 +1,241 @@
+date,product,category,region,orders,revenue,profit
+2025-01-01,Wireless Mouse,Accessories,Cairo,22,4158,900.43
+2025-01-01,Wireless Mouse,Accessories,Alexandria,51,10608,2900.45
+2025-01-01,Wireless Mouse,Accessories,Giza,32,1152,385.5
+2025-01-01,Wireless Mouse,Accessories,Mansoura,77,14322,4195.4
+2025-01-01,Keyboard,Accessories,Cairo,58,2494,546.4
+2025-01-01,Keyboard,Accessories,Alexandria,57,5586,1809.24
+2025-01-01,Keyboard,Accessories,Giza,81,12879,3876.68
+2025-01-01,Keyboard,Accessories,Mansoura,61,6954,1182.13
+2025-01-01,Monitor,Electronics,Cairo,22,3058,409.89
+2025-01-01,Monitor,Electronics,Alexandria,87,17487,4528.54
+2025-01-01,Monitor,Electronics,Giza,29,5365,1062.25
+2025-01-01,Monitor,Electronics,Mansoura,20,4660,1474.83
+2025-01-01,Headphones,Electronics,Cairo,72,13680,2227.38
+2025-01-01,Headphones,Electronics,Alexandria,45,5400,700.04
+2025-01-01,Headphones,Electronics,Giza,61,2989,807.84
+2025-01-01,Headphones,Electronics,Mansoura,93,16926,5633.86
+2025-01-01,Desk Lamp,Home,Cairo,49,4312,868.87
+2025-01-01,Desk Lamp,Home,Alexandria,21,2520,407.44
+2025-01-01,Desk Lamp,Home,Giza,54,2376,533.78
+2025-01-01,Desk Lamp,Home,Mansoura,43,2838,758.77
+2025-02-01,Wireless Mouse,Accessories,Cairo,94,10622,3220.48
+2025-02-01,Wireless Mouse,Accessories,Alexandria,68,11696,2207.28
+2025-02-01,Wireless Mouse,Accessories,Giza,80,16160,4800.3
+2025-02-01,Wireless Mouse,Accessories,Mansoura,86,8772,1609.07
+2025-02-01,Keyboard,Accessories,Cairo,35,5880,886.38
+2025-02-01,Keyboard,Accessories,Alexandria,85,5015,609.92
+2025-02-01,Keyboard,Accessories,Giza,82,15744,4192.11
+2025-02-01,Keyboard,Accessories,Mansoura,55,9515,2776.1
+2025-02-01,Monitor,Electronics,Cairo,62,7316,1793.32
+2025-02-01,Monitor,Electronics,Alexandria,18,828,120.22
+2025-02-01,Monitor,Electronics,Giza,52,8580,1918.84
+2025-02-01,Monitor,Electronics,Mansoura,87,12354,3561.66
+2025-02-01,Headphones,Electronics,Cairo,63,9891,2391.52
+2025-02-01,Headphones,Electronics,Alexandria,22,3080,575.56
+2025-02-01,Headphones,Electronics,Giza,66,1386,299.48
+2025-02-01,Headphones,Electronics,Mansoura,98,6174,1295.78
+2025-02-01,Desk Lamp,Home,Cairo,99,20493,3513.87
+2025-02-01,Desk Lamp,Home,Alexandria,84,2352,427.84
+2025-02-01,Desk Lamp,Home,Giza,93,7533,2000.93
+2025-02-01,Desk Lamp,Home,Mansoura,25,3500,1023.6
+2025-03-01,Wireless Mouse,Accessories,Cairo,99,16236,3399.9
+2025-03-01,Wireless Mouse,Accessories,Alexandria,50,9900,1551.67
+2025-03-01,Wireless Mouse,Accessories,Giza,43,860,120.24
+2025-03-01,Wireless Mouse,Accessories,Mansoura,80,14160,3138.04
+2025-03-01,Keyboard,Accessories,Cairo,75,3825,880.63
+2025-03-01,Keyboard,Accessories,Alexandria,94,4606,1258.32
+2025-03-01,Keyboard,Accessories,Giza,57,6555,1336.07
+2025-03-01,Keyboard,Accessories,Mansoura,35,2870,742.36
+2025-03-01,Monitor,Electronics,Cairo,66,6336,882.5
+2025-03-01,Monitor,Electronics,Alexandria,44,1804,598.24
+2025-03-01,Monitor,Electronics,Giza,46,10074,2759.63
+2025-03-01,Monitor,Electronics,Mansoura,53,3922,1306.88
+2025-03-01,Headphones,Electronics,Cairo,37,7030,1952.34
+2025-03-01,Headphones,Electronics,Alexandria,82,9512,1711.14
+2025-03-01,Headphones,Electronics,Giza,21,756,240.84
+2025-03-01,Headphones,Electronics,Mansoura,25,2925,481.22
+2025-03-01,Desk Lamp,Home,Cairo,76,6308,1560.78
+2025-03-01,Desk Lamp,Home,Alexandria,61,3294,1016.05
+2025-03-01,Desk Lamp,Home,Giza,16,2960,823.71
+2025-03-01,Desk Lamp,Home,Mansoura,71,7952,2051.68
+2025-04-01,Wireless Mouse,Accessories,Cairo,26,3796,998.22
+2025-04-01,Wireless Mouse,Accessories,Alexandria,68,2244,474.56
+2025-04-01,Wireless Mouse,Accessories,Giza,81,1944,444.55
+2025-04-01,Wireless Mouse,Accessories,Mansoura,30,2670,405.29
+2025-04-01,Keyboard,Accessories,Cairo,72,2736,682.04
+2025-04-01,Keyboard,Accessories,Alexandria,82,4346,1406.05
+2025-04-01,Keyboard,Accessories,Giza,99,14355,2818.05
+2025-04-01,Keyboard,Accessories,Mansoura,67,9849,1231.29
+2025-04-01,Monitor,Electronics,Cairo,27,6210,1404.12
+2025-04-01,Monitor,Electronics,Alexandria,54,10314,1425.4
+2025-04-01,Monitor,Electronics,Giza,38,4712,1074.13
+2025-04-01,Monitor,Electronics,Mansoura,52,11752,2888.41
+2025-04-01,Headphones,Electronics,Cairo,61,7381,1319.24
+2025-04-01,Headphones,Electronics,Alexandria,96,8544,2003.98
+2025-04-01,Headphones,Electronics,Giza,87,9831,1226.46
+2025-04-01,Headphones,Electronics,Mansoura,45,9000,2854.4
+2025-04-01,Desk Lamp,Home,Cairo,61,2806,678.74
+2025-04-01,Desk Lamp,Home,Alexandria,41,1599,428.36
+2025-04-01,Desk Lamp,Home,Giza,25,1950,516.89
+2025-04-01,Desk Lamp,Home,Mansoura,77,13706,3962.44
+2025-05-01,Wireless Mouse,Accessories,Cairo,42,1638,526.65
+2025-05-01,Wireless Mouse,Accessories,Alexandria,97,6402,820.93
+2025-05-01,Wireless Mouse,Accessories,Giza,27,3753,756.62
+2025-05-01,Wireless Mouse,Accessories,Mansoura,41,8241,2454.3
+2025-05-01,Keyboard,Accessories,Cairo,96,8256,2721.49
+2025-05-01,Keyboard,Accessories,Alexandria,68,5440,1269.22
+2025-05-01,Keyboard,Accessories,Giza,91,6552,2135.49
+2025-05-01,Keyboard,Accessories,Mansoura,30,1560,202.61
+2025-05-01,Monitor,Electronics,Cairo,40,4480,1515.69
+2025-05-01,Monitor,Electronics,Alexandria,27,5805,1652.65
+2025-05-01,Monitor,Electronics,Giza,86,18490,5853.16
+2025-05-01,Monitor,Electronics,Mansoura,24,3144,595.8
+2025-05-01,Headphones,Electronics,Cairo,16,3008,798.82
+2025-05-01,Headphones,Electronics,Alexandria,49,4851,682.94
+2025-05-01,Headphones,Electronics,Giza,77,14091,2504.55
+2025-05-01,Headphones,Electronics,Mansoura,15,3375,583.92
+2025-05-01,Desk Lamp,Home,Cairo,17,714,216.23
+2025-05-01,Desk Lamp,Home,Alexandria,90,4410,703.13
+2025-05-01,Desk Lamp,Home,Giza,46,6854,2141.21
+2025-05-01,Desk Lamp,Home,Mansoura,18,1062,199.94
+2025-06-01,Wireless Mouse,Accessories,Cairo,99,18711,6245.77
+2025-06-01,Wireless Mouse,Accessories,Alexandria,57,7239,1097.85
+2025-06-01,Wireless Mouse,Accessories,Giza,94,1692,288.53
+2025-06-01,Wireless Mouse,Accessories,Mansoura,38,1672,449.91
+2025-06-01,Keyboard,Accessories,Cairo,97,4074,942.69
+2025-06-01,Keyboard,Accessories,Alexandria,93,15903,3941.49
+2025-06-01,Keyboard,Accessories,Giza,50,2950,875.88
+2025-06-01,Keyboard,Accessories,Mansoura,17,2975,840.67
+2025-06-01,Monitor,Electronics,Cairo,85,3740,550.62
+2025-06-01,Monitor,Electronics,Alexandria,63,14049,2914.71
+2025-06-01,Monitor,Electronics,Giza,97,7954,1809.44
+2025-06-01,Monitor,Electronics,Mansoura,58,9512,3141.22
+2025-06-01,Headphones,Electronics,Cairo,59,4661,1507.64
+2025-06-01,Headphones,Electronics,Alexandria,57,1140,276.04
+2025-06-01,Headphones,Electronics,Giza,27,4239,607.44
+2025-06-01,Headphones,Electronics,Mansoura,76,3496,741.87
+2025-06-01,Desk Lamp,Home,Cairo,15,3480,873.93
+2025-06-01,Desk Lamp,Home,Alexandria,30,6720,1995.57
+2025-06-01,Desk Lamp,Home,Giza,51,6120,1791.01
+2025-06-01,Desk Lamp,Home,Mansoura,86,1634,235.32
+2025-07-01,Wireless Mouse,Accessories,Cairo,39,7839,2314.85
+2025-07-01,Wireless Mouse,Accessories,Alexandria,54,3618,856.63
+2025-07-01,Wireless Mouse,Accessories,Giza,80,12080,3755.7
+2025-07-01,Wireless Mouse,Accessories,Mansoura,79,11850,2497.57
+2025-07-01,Keyboard,Accessories,Cairo,25,2475,528.89
+2025-07-01,Keyboard,Accessories,Alexandria,24,3864,1201.12
+2025-07-01,Keyboard,Accessories,Giza,38,4446,775.94
+2025-07-01,Keyboard,Accessories,Mansoura,37,2516,714.85
+2025-07-01,Monitor,Electronics,Cairo,86,17028,2437.75
+2025-07-01,Monitor,Electronics,Alexandria,89,2581,647.25
+2025-07-01,Monitor,Electronics,Giza,45,2115,637.52
+2025-07-01,Monitor,Electronics,Mansoura,42,3528,535.03
+2025-07-01,Headphones,Electronics,Cairo,92,20424,3194.66
+2025-07-01,Headphones,Electronics,Alexandria,28,2212,340.19
+2025-07-01,Headphones,Electronics,Giza,53,2120,264.26
+2025-07-01,Headphones,Electronics,Mansoura,75,2025,320.8
+2025-07-01,Desk Lamp,Home,Cairo,85,2295,573.87
+2025-07-01,Desk Lamp,Home,Alexandria,58,9744,2013.1
+2025-07-01,Desk Lamp,Home,Giza,85,7310,1688.58
+2025-07-01,Desk Lamp,Home,Mansoura,77,16247,4991.87
+2025-08-01,Wireless Mouse,Accessories,Cairo,60,1440,230.3
+2025-08-01,Wireless Mouse,Accessories,Alexandria,90,6120,1070.18
+2025-08-01,Wireless Mouse,Accessories,Giza,69,9867,2087.64
+2025-08-01,Wireless Mouse,Accessories,Mansoura,38,988,199.77
+2025-08-01,Keyboard,Accessories,Cairo,93,12276,1747.71
+2025-08-01,Keyboard,Accessories,Alexandria,22,4444,584.08
+2025-08-01,Keyboard,Accessories,Giza,49,10927,1549.5
+2025-08-01,Keyboard,Accessories,Mansoura,86,17544,5589.23
+2025-08-01,Monitor,Electronics,Cairo,35,8225,2438.27
+2025-08-01,Monitor,Electronics,Alexandria,64,12160,3177.97
+2025-08-01,Monitor,Electronics,Giza,67,12730,1904.43
+2025-08-01,Monitor,Electronics,Mansoura,85,11475,2675.16
+2025-08-01,Headphones,Electronics,Cairo,97,20079,4453.84
+2025-08-01,Headphones,Electronics,Alexandria,81,8181,2132.82
+2025-08-01,Headphones,Electronics,Giza,36,2664,401.6
+2025-08-01,Headphones,Electronics,Mansoura,51,6222,1317.29
+2025-08-01,Desk Lamp,Home,Cairo,66,4422,888.17
+2025-08-01,Desk Lamp,Home,Alexandria,57,5529,1061.84
+2025-08-01,Desk Lamp,Home,Giza,51,5100,1381.4
+2025-08-01,Desk Lamp,Home,Mansoura,35,2835,932.0
+2025-09-01,Wireless Mouse,Accessories,Cairo,72,15912,3592.93
+2025-09-01,Wireless Mouse,Accessories,Alexandria,80,7040,1674.08
+2025-09-01,Wireless Mouse,Accessories,Giza,96,19680,5187.04
+2025-09-01,Wireless Mouse,Accessories,Mansoura,32,6240,1480.12
+2025-09-01,Keyboard,Accessories,Cairo,80,12560,2303.43
+2025-09-01,Keyboard,Accessories,Alexandria,30,5400,888.46
+2025-09-01,Keyboard,Accessories,Giza,65,11115,3438.52
+2025-09-01,Keyboard,Accessories,Mansoura,93,4092,1044.13
+2025-09-01,Monitor,Electronics,Cairo,69,2484,694.67
+2025-09-01,Monitor,Electronics,Alexandria,64,2176,709.17
+2025-09-01,Monitor,Electronics,Giza,76,3420,1131.86
+2025-09-01,Monitor,Electronics,Mansoura,29,5655,1417.2
+2025-09-01,Headphones,Electronics,Cairo,52,9932,2929.2
+2025-09-01,Headphones,Electronics,Alexandria,94,21338,3750.03
+2025-09-01,Headphones,Electronics,Giza,76,11172,1574.26
+2025-09-01,Headphones,Electronics,Mansoura,59,9027,1423.41
+2025-09-01,Desk Lamp,Home,Cairo,25,3550,873.07
+2025-09-01,Desk Lamp,Home,Alexandria,55,6545,1537.94
+2025-09-01,Desk Lamp,Home,Giza,76,14136,4181.91
+2025-09-01,Desk Lamp,Home,Mansoura,59,7375,1857.84
+2025-10-01,Wireless Mouse,Accessories,Cairo,26,5824,852.29
+2025-10-01,Wireless Mouse,Accessories,Alexandria,81,3321,462.6
+2025-10-01,Wireless Mouse,Accessories,Giza,56,9128,1935.99
+2025-10-01,Wireless Mouse,Accessories,Mansoura,93,17577,4704.85
+2025-10-01,Keyboard,Accessories,Cairo,77,6930,2201.25
+2025-10-01,Keyboard,Accessories,Alexandria,84,15624,2804.78
+2025-10-01,Keyboard,Accessories,Giza,82,7872,1489.2
+2025-10-01,Keyboard,Accessories,Mansoura,41,2050,312.65
+2025-10-01,Monitor,Electronics,Cairo,22,4950,1070.88
+2025-10-01,Monitor,Electronics,Alexandria,77,7777,2181.69
+2025-10-01,Monitor,Electronics,Giza,29,4031,1313.91
+2025-10-01,Monitor,Electronics,Mansoura,45,8550,1927.69
+2025-10-01,Headphones,Electronics,Cairo,26,2574,867.59
+2025-10-01,Headphones,Electronics,Alexandria,15,2640,869.25
+2025-10-01,Headphones,Electronics,Giza,51,2091,642.18
+2025-10-01,Headphones,Electronics,Mansoura,89,14062,2064.62
+2025-10-01,Desk Lamp,Home,Cairo,55,8085,2190.56
+2025-10-01,Desk Lamp,Home,Alexandria,61,1037,228.09
+2025-10-01,Desk Lamp,Home,Giza,76,15200,2811.68
+2025-10-01,Desk Lamp,Home,Mansoura,97,11446,2487.32
+2025-11-01,Wireless Mouse,Accessories,Cairo,16,1312,422.54
+2025-11-01,Wireless Mouse,Accessories,Alexandria,77,14630,2111.54
+2025-11-01,Wireless Mouse,Accessories,Giza,48,11472,3595.6
+2025-11-01,Wireless Mouse,Accessories,Mansoura,73,5694,1731.64
+2025-11-01,Keyboard,Accessories,Cairo,18,684,232.43
+2025-11-01,Keyboard,Accessories,Alexandria,17,2788,733.32
+2025-11-01,Keyboard,Accessories,Giza,67,2345,744.18
+2025-11-01,Keyboard,Accessories,Mansoura,88,1848,319.67
+2025-11-01,Monitor,Electronics,Cairo,53,2491,724.6
+2025-11-01,Monitor,Electronics,Alexandria,83,4897,1568.71
+2025-11-01,Monitor,Electronics,Giza,39,6318,808.42
+2025-11-01,Monitor,Electronics,Mansoura,15,240,31.53
+2025-11-01,Headphones,Electronics,Cairo,84,12684,3758.6
+2025-11-01,Headphones,Electronics,Alexandria,96,6528,2003.25
+2025-11-01,Headphones,Electronics,Giza,35,945,279.92
+2025-11-01,Headphones,Electronics,Mansoura,97,21631,6270.04
+2025-11-01,Desk Lamp,Home,Cairo,86,14792,4502.03
+2025-11-01,Desk Lamp,Home,Alexandria,52,1248,205.16
+2025-11-01,Desk Lamp,Home,Giza,24,1032,238.39
+2025-11-01,Desk Lamp,Home,Mansoura,60,10920,2823.94
+2025-12-01,Wireless Mouse,Accessories,Cairo,22,4532,698.59
+2025-12-01,Wireless Mouse,Accessories,Alexandria,84,15120,2456.53
+2025-12-01,Wireless Mouse,Accessories,Giza,16,1200,331.41
+2025-12-01,Wireless Mouse,Accessories,Mansoura,59,13865,3529.19
+2025-12-01,Keyboard,Accessories,Cairo,58,1566,400.25
+2025-12-01,Keyboard,Accessories,Alexandria,15,360,113.22
+2025-12-01,Keyboard,Accessories,Giza,54,9396,1485.4
+2025-12-01,Keyboard,Accessories,Mansoura,46,1610,258.21
+2025-12-01,Monitor,Electronics,Cairo,46,10810,2387.75
+2025-12-01,Monitor,Electronics,Alexandria,61,11651,3029.37
+2025-12-01,Monitor,Electronics,Giza,89,12727,1933.6
+2025-12-01,Monitor,Electronics,Mansoura,36,8172,1522.41
+2025-12-01,Headphones,Electronics,Cairo,50,7250,1986.14
+2025-12-01,Headphones,Electronics,Alexandria,36,5796,1894.89
+2025-12-01,Headphones,Electronics,Giza,28,1344,311.59
+2025-12-01,Headphones,Electronics,Mansoura,73,7665,1719.39
+2025-12-01,Desk Lamp,Home,Cairo,25,1025,153.24
+2025-12-01,Desk Lamp,Home,Alexandria,95,7315,1368.16
+2025-12-01,Desk Lamp,Home,Giza,67,7437,1892.1
+2025-12-01,Desk Lamp,Home,Mansoura,49,7693,1620.13
