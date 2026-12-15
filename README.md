@@ -12,4 +12,4 @@
 
 ## Hosting setup
 
-This folder is prepared for Streamlit Community Cloud: `requirements.txt` lists the app packages, and `app.py` locates `data.csv` alongside itself. To publish, upload these project files to a GitHub repository, then choose `app.py` as the entrypoint in Streamlit Community Cloud. A public deployment makes the dashboard accessible by link, so only use this sample dataset unless you have client approval and an appropriate private hosting arrangement.
+The Python app is prepared for Streamlit Community Cloud: `requirements.txt` lists its packages, and `app.py` locates `data.csv` alongside itself. This repository also includes `index.html` and a local `plotly.min.js` file for a browser-only version that can be hosted from GitHub Pages. Both versions use generated fictional sample data. For client data, use only a client-approved private hosting arrangement.
